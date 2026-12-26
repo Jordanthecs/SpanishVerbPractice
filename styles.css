@@ -1,0 +1,55 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #3e3e3e;
+}
+
+.Options-Bar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: #3acaff;
+}
+
+.Options{
+    margin: 0;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.Options-Bar-Space{
+    padding-left: 20%;
+}
+
+.Option-List{
+    list-style-type: none;
+    padding: 3%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 150%;
+    font-weight: 300;
+    text-decoration: none;
+}
+
+.Option-List:hover{
+    color: #ff8df4;
+    transition: all .3s ease-in-out;
+}
+
+a{
+    text-decoration: none;
+    color: #000000;
+}
+
+a:hover{
+    color: #ff8df4;
+    transition: all .3s ease-in-out;
+}
+
+.Game-Body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 200%;
+    color: #ffffff;
+    padding-bottom: 20%;
+}
